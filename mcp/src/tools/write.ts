@@ -111,7 +111,7 @@ export function registerWriteTools(server: McpServer, context: HingeMcpContext):
       title: "Update dating preferences",
       description: "Merges the given fields into the user's dating preferences and saves them. Read hinge_preferences first; fields not given are kept. Confirm with the user first.",
       inputSchema: {
-        preferences: z.record(z.unknown()).describe("Partial preferences object using the same keys hinge_preferences returns (for example maxDistance, genderedAgeRanges, dealbreakers)")
+        preferences: z.record(z.string(), z.unknown()).describe("Partial preferences object using the same keys hinge_preferences returns (for example maxDistance, genderedAgeRanges, dealbreakers)")
       },
       annotations: { ...WRITE, idempotentHint: true }
     },

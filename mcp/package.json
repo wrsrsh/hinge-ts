@@ -26,13 +26,13 @@
     "start:http": "node dist/cli.js --http"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "hinge-ts": "file:..",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.4",
-    "typescript": "^5.9.0"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=20"
